@@ -6,6 +6,12 @@
     
     ![opencode-with-mine-mcp](.assert\opencode-with-mine-mcp.png)
 
+2. 使用 antropic 构建一个基本 [tui-chat-bot](src\building_effective_agents\chat.py) 
+
+    [教程参考](https://platform.claude.com/docs/zh-CN/cli-sdks-libraries/sdks/python)
+
+    ![chatbot](.assert\chatbot.png)
+
 ## 下一步
 
 使用 anthropic-sdk 构建一个最基本的 loop, 工具使用该 mcp 提供.
